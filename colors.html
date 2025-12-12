@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nairobi Lazima Iwork Pattern</title>
+    <style>
+        body {
+            height: 100vh;
+            margin: 0;
+            background: 
+                /* Main diagonal gradient */
+                linear-gradient(45deg, 
+                    #F4D03F 25%,  /* Yellow */
+                    #1D4E26 25%, 
+                    #1D4E26 50%, 
+                    #F4D03F 50%, 
+                    #F4D03F 75%, 
+                    #1D4E26 75%, 
+                    #1D4E26),
+                linear-gradient(-45deg, 
+                    #F4D03F 25%,  /* Yellow */
+                    #1D4E26 25%, 
+                    #1D4E26 50%, 
+                    #F4D03F 50%, 
+                    #F4D03F 75%, 
+                    #1D4E26 75%, 
+                    #1D4E26);
+            background-size: 50px 50px;  /* Adjust size for the blocks */
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-family: Arial, sans-serif;
+
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('pngegg.png'); /* Specify the image path */
+            background-size: contain;  /* Ensures the image covers the entire page */
+            background-position: center;  /* Center the image */
+            background-attachment: fixed;  /* Keeps the background fixed while scrolling */
+            height: 100vh;  /* Make sure the body takes up the full viewport height */
+            margin: 0;  /* Remove default margin */
+        }
+
+        /* White diagonal lines */
+        body::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                linear-gradient(135deg, white 1px, transparent 1px),
+                linear-gradient(-135deg, white 1px, transparent 1px);
+            background-size: 20px 20px;
+            pointer-events: none; /* So content remains clickable */
+        }
+
+        .content {
+            text-align: center;
+            z-index: 1;
+            color: white;
+            font-size: 2rem;
+            padding: 20px;
+            background-color: rgba(0, 0, 0, 0.5); /* Optional: Adds a dark overlay for better text visibility *
+        }
+
+        h1, p {
+            color: #fff;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+        }
+    </style>
+</head>
+<body>
+    <div class="content">
+        <h1>Nairobi Lazima Iwork Pattern</h1>
+        <p>This background mimics the pattern in the image you uploaded!</p>
+    </div>
+</body>
+</html>
